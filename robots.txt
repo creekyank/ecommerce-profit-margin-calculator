@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://creekyank.github.io/ecommerce-profit-margin-calculator/sitemap.xml
